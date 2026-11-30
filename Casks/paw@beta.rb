@@ -1,6 +1,6 @@
 cask "paw@beta" do
-  version "0.1.0-beta.42"
-  sha256 "88d3075bfe7c4eab28991107959d5fd4e6fb7d6c5355b9c8ac7f3ed5f66bbaaf"
+  version "0.1.0-beta.43"
+  sha256 "e04d307403bc08013c2a7da8590c62001572e90a8667ba89f3983c951737ec92"
 
   url "https://github.com/pseudobun/paw/releases/download/v#{version}/paw-#{version}-macos.zip"
   name "paw"
