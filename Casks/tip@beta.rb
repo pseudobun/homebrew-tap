@@ -1,6 +1,6 @@
 cask "tip@beta" do
-  version "0.1.0-beta.9"
-  sha256 "d4cfcd42ef8249b9187eba8832fcf7cc49ca30e7148d4039017603687fdeebd0"
+  version "0.1.0-beta.10"
+  sha256 "1e1ac28fa1e3bd7f046c7d23fe931f4dd4e22f5105e62f6c6ece6434ee6d0cf4"
 
   url "https://github.com/pseudobun/tip/releases/download/v#{version}/tip-#{version}-macos.zip"
   name "tip"
