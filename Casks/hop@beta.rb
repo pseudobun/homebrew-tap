@@ -1,6 +1,6 @@
 cask "hop@beta" do
-  version "0.1.0-beta.33"
-  sha256 "abe481c4d9527062b42c423db776aafbb091bc7535da534862e322cdd887c398"
+  version "0.1.0-beta.34"
+  sha256 "b8f35b83d557b3e64f2a833cf82e87b77ce6ad44d072b64210832c8197917324"
 
   url "https://github.com/pseudobun/hop/releases/download/v#{version}/hop-#{version}-macos.zip"
   name "hop"
